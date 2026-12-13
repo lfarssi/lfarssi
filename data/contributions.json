@@ -1,21 +1,21 @@
 {
   "username": "lfarssi",
-  "generated_at": "2026-12-12T22:15:44Z",
+  "generated_at": "2026-12-13T21:42:49Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 13102,
-  "active_days": 368,
-  "avg_per_active_day": 35.6,
+  "total_contributions": 12935,
+  "active_days": 362,
+  "avg_per_active_day": 35.7,
   "current_streak": {
-    "length": 157,
+    "length": 158,
     "start": "2026-07-09",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "longest_streak": {
-    "length": 168,
-    "start": "2025-12-07",
+    "length": 161,
+    "start": "2025-12-14",
     "end": "2026-05-23"
   },
   "best_day": {
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 1419
+      "total": 1228
     },
     {
       "month": "2026-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 341
+      "total": 365
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 22
-    },
-    {
-      "date": "2025-12-08",
-      "count": 23
-    },
-    {
-      "date": "2025-12-09",
-      "count": 28
-    },
-    {
-      "date": "2025-12-10",
-      "count": 28
-    },
-    {
-      "date": "2025-12-11",
-      "count": 27
-    },
-    {
-      "date": "2025-12-12",
-      "count": 27
-    },
-    {
-      "date": "2025-12-13",
-      "count": 36
-    },
     {
       "date": "2025-12-14",
       "count": 66
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-12-12",
-      "count": 21
+      "count": 22
+    },
+    {
+      "date": "2026-12-13",
+      "count": 23
     }
   ]
 }
